@@ -1,40 +1,16 @@
 {
   "dealership": "Northland Chrysler Jeep Dodge",
-  "generated_at": "2026-12-10T18:11:33",
-  "vehicle_count": 194,
+  "generated_at": "2026-12-10T20:52:48",
+  "vehicle_count": 206,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Dodge RAM 1500 2006 for salein Prince George",
-      "vin": "1D7HU18286S562525",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/7ad91fc12e46.html",
-      "condition": "used",
-      "price": 4709.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota Tundra 2007 for salein Prince George",
-      "vin": "5TFCT54157X001232",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/fcae07c7d5cf.html",
-      "condition": "used",
-      "price": 12309.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "Ford Super Duty F-350 SRW 2009 for salein Prince George",
       "vin": "1FTWW31RX9EA56650",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/b9c9010f493b.html",
       "condition": "used",
       "price": 19909.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "GMC Sierra 1500 2010 for salein Prince George",
-      "vin": "1GTSKVEA7AZ275007",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/6bc320f5abee.html",
-      "condition": "used",
-      "price": 9709.0,
       "price_currency": "CAD"
     },
     {
@@ -46,14 +22,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 1500 2013 for salein Prince George",
-      "vin": "1C6RR7LT5DS666588",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/1ec862d0c938.html",
-      "condition": "used",
-      "price": 12909.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Honda CR-V 2014 for salein Prince George",
       "vin": "2HKRM4H9XEH120842",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/c11da920c24f.html",
@@ -62,19 +30,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Grand Cherokee 2014 for salein Prince George",
-      "vin": "1C4RJFCG1EC253141",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/2303ef743aa7.html",
-      "condition": "used",
-      "price": 17709.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Chrysler Town & Country 2015 for salein Prince George",
       "vin": "2C4RC1CG8FR716303",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/1c30eae81a65.html",
       "condition": "used",
       "price": 9909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2015 for salein Prince George",
+      "vin": "1FTEX1EP2FKD73504",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/c365b44555cb.html",
+      "condition": "used",
+      "price": 19909.0,
       "price_currency": "CAD"
     },
     {
@@ -124,27 +92,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "GMC Sierra 1500 2017 for salein Prince George",
-      "vin": "3GTU2PEJ3HG415469",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/e2f8447bc8a2.html",
-      "condition": "used",
-      "price": 33512.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Hyundai Santa Fe XL 2017 for salein Prince George",
-      "vin": "KM8SNDHF4HU247371",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/caffe74d2fa5.html",
-      "condition": "used",
-      "price": 13909.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Kia Sportage 2017 for salein Prince George",
       "vin": "KNDPNCAC7H7201200",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/96648569c629.html",
       "condition": "used",
       "price": 8909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 2017 for salein Prince George",
+      "vin": "1C6RR7KG0HS640426",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/d37a4dd32f8f.html",
+      "condition": "used",
+      "price": 19685.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Forester 2017 for salein Prince George",
+      "vin": "JF2SJESC3HH528799",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/7ac5a2a30208.html",
+      "condition": "used",
+      "price": 21792.0,
       "price_currency": "CAD"
     },
     {
@@ -156,19 +124,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "RAM 3500 2018 for salein Prince George",
+      "vin": "3C63RRKL2JG182593",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/c7fc27dcfae3.html",
+      "condition": "used",
+      "price": 43909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2019 for salein Prince George",
+      "vin": "1FTEX1EP6KKD53816",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/e5fa114f655a.html",
+      "condition": "used",
+      "price": 17909.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford Super Duty F-250 SRW 2019 for salein Prince George",
       "vin": "1FT7W2B61KEF73294",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/5582c0a2f812.html",
       "condition": "used",
       "price": 38589.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Honda Civic Sedan 2019 for salein Prince George",
-      "vin": "2HGFC2F52KH012067",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/49464c6bcdf4.html",
-      "condition": "used",
-      "price": 19205.0,
       "price_currency": "CAD"
     },
     {
@@ -180,19 +156,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Compass 2019 for salein Prince George",
+      "vin": "3C4NJDAB9KT733745",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/4fbcaedff3be.html",
+      "condition": "used",
+      "price": 19793.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Titan 2019 for salein Prince George",
+      "vin": "1N6AA1E56KN521951",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/5d15ddbc4c49.html",
+      "condition": "used",
+      "price": 32398.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "RAM 1500 2019 for salein Prince George",
       "vin": "1C6SRFRT2KN812847",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/ce860b6816bc.html",
       "condition": "used",
       "price": 32489.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "RAM 1500 Classic 2019 for salein Prince George",
-      "vin": "1C6RR7FG9KS575335",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/da090fcb7b5f.html",
-      "condition": "used",
-      "price": 22827.0,
       "price_currency": "CAD"
     },
     {
@@ -209,14 +193,6 @@
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/dfe889095163.html",
       "condition": "used",
       "price": 23294.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford Escape 2020 for salein Prince George",
-      "vin": "1FMCU9H6XLUB50639",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/78d90a42913e.html",
-      "condition": "used",
-      "price": 22148.0,
       "price_currency": "CAD"
     },
     {
@@ -252,11 +228,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Subaru Crosstrek 2020 for salein Prince George",
+      "vin": "JF2GTAPC2L8274609",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/3112ab0cb123.html",
+      "condition": "used",
+      "price": 29628.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Highlander 2020 for salein Prince George",
+      "vin": "5TDDZRBH5LS005324",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/d790834e1167.html",
+      "condition": "used",
+      "price": 40896.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford F-150 2021 for salein Prince George",
       "vin": "1FTFW1E57MFB45008",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/bb75daa15422.html",
       "condition": "used",
       "price": 42612.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Accord Sedan 2021 for salein Prince George",
+      "vin": "1HGCV1F31MA800717",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/1181dd2b6cec.html",
+      "condition": "used",
+      "price": 30698.0,
       "price_currency": "CAD"
     },
     {
@@ -268,11 +268,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Tucson 2021 for salein Prince George",
+      "vin": "KM8J3CAL1MU370339",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/4d0e4e5004f6.html",
+      "condition": "used",
+      "price": 23657.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Grand Cherokee 2021 for salein Prince George",
       "vin": "1C4RJFBG9MC820745",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/a53b5a906f19.html",
       "condition": "used",
       "price": 32291.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee L 2021 for salein Prince George",
+      "vin": "1C4RJKBG6M8102680",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/1c56e8f44535.html",
+      "condition": "used",
+      "price": 36950.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Titan 2021 for salein Prince George",
+      "vin": "1N6AA1ED5MN518355",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/1d9ef1fb00ac.html",
+      "condition": "used",
+      "price": 36912.0,
       "price_currency": "CAD"
     },
     {
@@ -284,27 +308,41 @@
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 3500 2021 for salein Prince George",
-      "vin": "3C63R3EL5MG505807",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/819ce2930b2e.html",
+      "name": "Toyota Corolla Hatchback 2021 for salein Prince George",
+      "vin": "JTNK4MBE1M3137543",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/692410d45e6c.html",
       "condition": "used",
-      "price": 62547.0,
+      "price": 25712.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota RAV4 2021 for salein Prince George",
-      "vin": "2T3R1RFV2MC184338",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/01ee14a8984f.html",
+      "name": "Chevrolet Silverado 1500 2022 for salein Prince George",
+      "vin": "1GCUYFET9NZ129499",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/b07b366e038f.html",
+      "condition": "used"
+    },
+    {
+      "name": "Chrysler 300 2022 for salein Prince George",
+      "vin": "2C3CCASG8NH193817",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/86604e35c9ff.html",
       "condition": "used",
-      "price": 35594.0,
+      "price": 29708.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Escape 2022 for salein Prince George",
-      "vin": "1FMCU9H62NUA55267",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/31c46455ab0d.html",
+      "name": "Dodge Durango 2022 for salein Prince George",
+      "vin": "1C4SDJCT3NC190813",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/5393ad284a66.html",
       "condition": "used",
-      "price": 19963.0,
+      "price": 42978.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Cherokee 2022 for salein Prince George",
+      "vin": "1C4PJMBX6ND511421",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/70768eb759c3.html",
+      "condition": "used",
+      "price": 21444.0,
       "price_currency": "CAD"
     },
     {
@@ -316,11 +354,115 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Grand Wagoneer 2022 for salein Prince George",
+      "vin": "1C4SJVFJ7NS151593",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/862fe5934f7c.html",
+      "condition": "used",
+      "price": 56391.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Wagoneer 2022 for salein Prince George",
       "vin": "1C4SJVDT5NS166338",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/7d27c20a42a2.html",
       "condition": "used",
       "price": 51890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2022 for salein Prince George",
+      "vin": "1C4GJXAG4NW221329",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/78d60622453d.html",
+      "condition": "used",
+      "price": 30889.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2022 for salein Prince George",
+      "vin": "5XYRGDLC4NG096992",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/0067112ffc6f.html",
+      "condition": "used",
+      "price": 25288.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Frontier 2022 for salein Prince George",
+      "vin": "1N6ED1FK5NN688691",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/930e95ab5db9.html",
+      "condition": "used",
+      "price": 39903.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 2022 for salein Prince George",
+      "vin": "1C6SRFMT5NN106306",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/6489e5ec9c7a.html",
+      "condition": "used",
+      "price": 37945.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 Classic 2022 for salein Prince George",
+      "vin": "1C6RR7KT2NS236102",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/7e888d788a8c.html",
+      "condition": "used",
+      "price": 33406.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 2500 2022 for salein Prince George",
+      "vin": "3C6UR5FL3NG149566",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/ddc66e3fe8e8.html",
+      "condition": "used",
+      "price": 53120.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 3500 2022 for salein Prince George",
+      "vin": "3C63R3SL7NG288217",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/4bab54b78b47.html",
+      "condition": "used",
+      "price": 64803.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Ascent 2022 for salein Prince George",
+      "vin": "4S4WMALD7N3456288",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/d816af0366db.html",
+      "condition": "used",
+      "price": 31198.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Malibu 2023 for salein Prince George",
+      "vin": "1G1ZD5ST7PF147951",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/411af5aec425.html",
+      "condition": "used",
+      "price": 22638.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chrysler Pacifica 2023 for salein Prince George",
+      "vin": "2C4RC1BG8PR567619",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/adb7c1bd1434.html",
+      "condition": "used",
+      "price": 29930.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Challenger 2023 for salein Prince George",
+      "vin": "2C3CDZFJ7PH614480",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/dc335378b54b.html",
+      "condition": "used",
+      "price": 62677.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Hornet 2023 for salein Prince George",
+      "vin": "ZACNDFAN0P3A02186",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/5065aac83838.html",
+      "condition": "used",
+      "price": 24717.0,
       "price_currency": "CAD"
     },
     {
@@ -332,11 +474,43 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Honda CR-V 2023 for salein Prince George",
+      "vin": "2HKRS4H21PH111510",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/17da2be40487.html",
+      "condition": "used",
+      "price": 28986.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Honda CR-V Hybrid 2023 for salein Prince George",
       "vin": "2HKRS6H93PH201749",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/8e6d6a27007e.html",
       "condition": "used",
       "price": 44819.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2023 for salein Prince George",
+      "vin": "1C4HJXFN7PW681888",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/23bd1543466e.html",
+      "condition": "used",
+      "price": 44919.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2023 for salein Prince George",
+      "vin": "5XYRKDLF5PG205634",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/6bb19f8fed7f.html",
+      "condition": "used",
+      "price": 41677.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Pathfinder 2023 for salein Prince George",
+      "vin": "5N1DR3BE6PC276057",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/422004b6bebb.html",
+      "condition": "used",
+      "price": 38921.0,
       "price_currency": "CAD"
     },
     {
@@ -348,6 +522,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "RAM 1500 2023 for salein Prince George",
+      "vin": "1C6SRFVT2PN527451",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/58da3ac23e31.html",
+      "condition": "used",
+      "price": 49533.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "RAM 1500 Classic 2023 for salein Prince George",
       "vin": "1C6RR7KT9PS585552",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/e01401d6af0e.html",
@@ -356,11 +538,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Chevrolet Blazer 2024 for salein Prince George",
-      "vin": "3GNKBHR45RS226510",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/29701638f4ac.html",
+      "name": "RAM 3500 2023 for salein Prince George",
+      "vin": "3C63R3CL1PG560777",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/81d52f74e102.html",
       "condition": "used",
-      "price": 34723.0,
+      "price": 54150.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Outback 2023 for salein Prince George",
+      "vin": "4S4BTDKC2P3198860",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/c2cee5567784.html",
+      "condition": "used",
+      "price": 35328.0,
       "price_currency": "CAD"
     },
     {
@@ -388,6 +578,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Sierra 1500 2024 for salein Prince George",
+      "vin": "3GTUUDEL6RG262033",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/8eed83ebd4ba.html",
+      "condition": "used",
+      "price": 49939.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Terrain 2024 for salein Prince George",
+      "vin": "3GKALTEG8RL253235",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/d3d41796e4c0.html",
+      "condition": "used",
+      "price": 25784.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Elantra 2024 for salein Prince George",
       "vin": "KMHLM4DG5RU712702",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/0b4751f0ab0a.html",
@@ -401,6 +607,22 @@
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/50b9a842d485.html",
       "condition": "used",
       "price": 36698.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Compass 2024 for salein Prince George",
+      "vin": "3C4NJDAN5RT575442",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/2308ef132e57.html",
+      "condition": "used",
+      "price": 24677.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Gladiator 2024 for salein Prince George",
+      "vin": "1C6HJTAG6RL120577",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/231233baf5dd.html",
+      "condition": "used",
+      "price": 40568.0,
       "price_currency": "CAD"
     },
     {
@@ -431,14 +653,6 @@
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/91978aaba769.html",
       "condition": "used",
       "price": 41348.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota RAV4 2024 for salein Prince George",
-      "vin": "2T3B1RFV4RC464061",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/7566fc0fbb7d.html",
-      "condition": "used",
-      "price": 37307.0,
       "price_currency": "CAD"
     },
     {
@@ -514,14 +728,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Grand Cherokee L 2025 for salein Prince George",
-      "vin": "1C4RJKAG3S8703978",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/b63aa77c101b.html",
-      "condition": "used",
-      "price": 46931.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Kia Sorento 2025 for salein Prince George",
       "vin": "5XYRHDJF3SG371421",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/a93f71bc52dd.html",
@@ -562,14 +768,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 2500 2025 for salein Prince George",
-      "vin": "3C6UR5DJ9SG540671",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/b6d9624aa174.html",
-      "condition": "used",
-      "price": 59226.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Toyota RAV4 2025 for salein Prince George",
       "vin": "2T3B1RFV1SC532631",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/7da1706cead7.html",
@@ -600,6 +798,30 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet Trax 2026 for salein Prince George",
+      "vin": "KL77LHE20TC079006",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/85e2983170fc.html",
+      "condition": "used",
+      "price": 27646.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2026 for salein Prince George",
+      "vin": "1FTFW5L81TKE27767",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/9a07e2cc284f.html",
+      "condition": "used",
+      "price": 72698.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Santa Fe Hybrid 2026 for salein Prince George",
+      "vin": "KM8P2DG16TU188501",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/7f641193262f.html",
+      "condition": "used",
+      "price": 41963.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Wrangler 2026 for salein Prince George",
       "vin": "1C4PJXFNXTW191595",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/52a16d95b38f.html",
@@ -627,6 +849,14 @@
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/56a17dc002a2.html",
       "condition": "used",
       "price": 73336.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Taos 2026 for salein Prince George",
+      "vin": "3VVUC7B27TM007269",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/da938f5766c2.html",
+      "condition": "used",
+      "price": 29898.0,
       "price_currency": "CAD"
     },
     {
@@ -798,28 +1028,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2006 Dodge RAM 1500 SLTin Prince George",
-      "vin": "1D7HU18286S562525",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/e5d52e188c8c.html",
-      "year": 2006,
-      "make": "Dodge",
-      "model": "RAM 1500 SLTin Prince George",
-      "condition": "used",
-      "price": 4709.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2007 Toyota Tundra SR5in Prince George",
-      "vin": "5TFCT54157X001232",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/b4d2d7709a4a.html",
-      "year": 2007,
-      "make": "Toyota",
-      "model": "Tundra",
-      "condition": "used",
-      "price": 12309.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2009 Ford Super Duty F-350 SRW XLTin Prince George",
       "vin": "1FTWW31RX9EA56650",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/fd7bdb687b8b.html",
@@ -828,17 +1036,6 @@
       "model": "Super Duty",
       "condition": "used",
       "price": 19909.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2010 GMC Sierra 1500 SLEin Prince George",
-      "vin": "1GTSKVEA7AZ275007",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/80f8b3d4ef25.html",
-      "year": 2010,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 9709.0,
       "price_currency": "CAD"
     },
     {
@@ -853,17 +1050,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2013 RAM 1500 SLTin Prince George",
-      "vin": "1C6RR7LT5DS666588",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/f2c351274395.html",
-      "year": 2013,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 12909.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 Honda CR-V Touringin Prince George",
       "vin": "2HKRM4H9XEH120842",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/e41194d785e3.html",
@@ -875,17 +1061,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Jeep Grand Cherokee Overlandin Prince George",
-      "vin": "1C4RJFCG1EC253141",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/a6b1b573bbbf.html",
-      "year": 2014,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 17709.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2015 Chrysler Town & Country Touringin Prince George",
       "vin": "2C4RC1CG8FR716303",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/65a521a0ff8f.html",
@@ -894,6 +1069,17 @@
       "model": "Town & Country Touringin Prince George",
       "condition": "used",
       "price": 9909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Ford F-150 XLin Prince George",
+      "vin": "1FTEX1EP2FKD73504",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/6dcc4e2d3b07.html",
+      "year": 2015,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 19909.0,
       "price_currency": "CAD"
     },
     {
@@ -916,6 +1102,17 @@
       "model": "Renegade",
       "condition": "used",
       "price": 13509.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 RAM 1500 SLTin Prince George",
+      "vin": "1C6RR7GM1GS255339",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/5d437f52e605.html",
+      "year": 2016,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 18909.0,
       "price_currency": "CAD"
     },
     {
@@ -952,17 +1149,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Hyundai Santa Fe XL Luxuryin Prince George",
-      "vin": "KM8SNDHF4HU247371",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/44776866120d.html",
-      "year": 2017,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 13909.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Kia Sportage EXin Prince George",
       "vin": "KNDPNCAC7H7201200",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/8973370a9298.html",
@@ -974,36 +1160,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Honda Civic Sedan LXin Prince George",
-      "vin": "2HGFC2F52KH012067",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/5d8762a17000.html",
-      "year": 2019,
-      "make": "Honda",
-      "model": "Civic",
+      "name": "2017 Mercedes-Benz C-Class C 300 | AWD | Apple CarPlay | Heated Seats | Backup Camera | Android Auto |in Prince George",
+      "vin": "55SWF4KB8HU216401",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/0f48b102ecb5.html",
+      "year": 2017,
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
       "condition": "used",
-      "price": 19347.0,
+      "price": 15909.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Jeep Cherokee Northin Prince George",
-      "vin": "1C4PJMCN2KD277948",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/2d11458520bc.html",
+      "name": "2017 RAM 1500 STin Prince George",
+      "vin": "1C6RR7KG0HS640426",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/9ed6d525c191.html",
+      "year": 2017,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 19685.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Subaru Forester i Limitedin Prince George",
+      "vin": "JF2SJESC3HH528799",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/96b86e819b11.html",
+      "year": 2017,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 21792.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Ford F-150 XLTin Prince George",
+      "vin": "1FTEX1EP6KKD53816",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/82b5f53ffd36.html",
+      "year": 2019,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 17909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Jeep Cherokee Trailhawkin Prince George",
+      "vin": "1C4PJMBX6KD196602",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/d285a93025e1.html",
       "year": 2019,
       "make": "Jeep",
       "model": "Cherokee",
       "condition": "used",
-      "price": 15900.0,
+      "price": 24453.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 RAM 1500 Classic Expressin Prince George",
-      "vin": "1C6RR7FG9KS575335",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/52a92f294eb0.html",
+      "name": "2019 Jeep Compass Upland Editionin Prince George",
+      "vin": "3C4NJDAB9KT733745",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/6caa6147e825.html",
       "year": 2019,
-      "make": "RAM",
-      "model": "1500 Classic",
+      "make": "Jeep",
+      "model": "Compass",
       "condition": "used",
-      "price": 22827.0,
+      "price": 19793.0,
       "price_currency": "CAD"
     },
     {
@@ -1018,17 +1237,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Ford Escape SEL | AWD | Apple CarPlay | NAV | Remote Start | Heated Seats | Backup Camera | Android Auto |in Prince George",
-      "vin": "1FMCU9H6XLUB50639",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/880667cd5c23.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 22148.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Kia Sportage LXin Prince George",
       "vin": "KNDPMCAC9L7714542",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/5a75dae298cd.html",
@@ -1040,14 +1248,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford Escape SEL | AWD | Apple CarPlay | NAV | Remote Start | Heated Seats | Backup Camera | Android Auto |in Prince George",
-      "vin": "1FMCU9H62NUA55267",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/56b52a07cb2e.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Escape",
+      "name": "2020 RAM 1500 Classic Express | 4WD | Apple CarPlay | Remote Start | Backup Camera | Android Auto |in Prince George",
+      "vin": "3C6RR7KT6LG158170",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/abdf479fbe2e.html",
+      "year": 2020,
+      "make": "RAM",
+      "model": "1500 Classic",
       "condition": "used",
-      "price": 19963.0,
+      "price": 18909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Tucson Urban Edition | AWD | Sunroof | Apple CarPlay | Heated Seats | Backup Camera |in Prince George",
+      "vin": "KM8J3CAL1MU370339",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/ee1282bbea11.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 23657.0,
       "price_currency": "CAD"
     },
     {
@@ -1062,135 +1281,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Jeep Cherokee ",
-      "vin": "1C4PJMBX6ND511421",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/70768eb759c3.html",
+      "name": "2022 Kia Sorento LX+in Prince George",
+      "vin": "5XYRGDLC4NG096992",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/9cee22ed382d.html",
       "year": 2022,
-      "make": "Jeep",
-      "model": "Cherokee",
+      "make": "Kia",
+      "model": "Sorento",
       "condition": "used",
-      "price": 26136.0,
+      "price": 25288.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Jeep Grand Wagoneer ",
-      "vin": "1C4SJVFJ7NS151593",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/862fe5934f7c.html",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Grand Wagoneer",
-      "condition": "used",
-      "price": 59814.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Jeep Wrangler ",
-      "vin": "1C4GJXAG4NW221329",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/78d60622453d.html",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 33722.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 1500 ",
-      "vin": "1C6SRFVT7NN403883",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/6489e5ec9c7a.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 42989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 2500 ",
-      "vin": "3C6UR5FL3NG149566",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/ddc66e3fe8e8.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "2500",
-      "condition": "used",
-      "price": 60080.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 3500 ",
-      "vin": "3C63R3SL7NG288217",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/4bab54b78b47.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 69898.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Subaru Ascent ",
-      "vin": "4S4WMALD7N3456288",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/d816af0366db.html",
-      "year": 2022,
-      "make": "Subaru",
-      "model": "Ascent",
-      "condition": "used",
-      "price": 34764.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Chrysler Pacifica ",
-      "vin": "2C4RC1BG8PR567619",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/adb7c1bd1434.html",
+      "name": "2023 Chevrolet Malibu 1LTin Prince George",
+      "vin": "1G1ZD5ST7PF147951",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/e582d1f9b91e.html",
       "year": 2023,
-      "make": "Chrysler",
-      "model": "Pacifica",
+      "make": "Chevrolet",
+      "model": "Malibu",
       "condition": "used",
-      "price": 32748.0,
+      "price": 22638.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Dodge Challenger ",
-      "vin": "2C3CDZFJ7PH614480",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/dc335378b54b.html",
+      "name": "2023 Dodge Hornet GTin Prince George",
+      "vin": "ZACNDFAN0P3A02186",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/849a9a1f87c1.html",
       "year": 2023,
       "make": "Dodge",
-      "model": "Challenger",
+      "model": "Hornet",
       "condition": "used",
-      "price": 62677.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford Ranger ",
-      "vin": "1FTER4FHXPLE12726",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/d76407b0ed85.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "Ranger",
-      "condition": "used",
-      "price": 39495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Compass Altitude | 4WD | Sunroof | NAV | Apple CarPlay | Remote Start | Backup Camera | Android Auto |in Prince George",
-      "vin": "3C4NJDFN3PT508652",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/515cf1171da0.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "used",
-      "price": 25010.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Compass ",
-      "vin": "3C4NJDFN3PT508652",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/38990dc70dcb.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "used",
-      "price": 27006.0,
+      "price": 24717.0,
       "price_currency": "CAD"
     },
     {
@@ -1216,50 +1336,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM 1500 ",
-      "vin": "1C6SRFLT3PN698261",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/58da3ac23e31.html",
-      "year": 2023,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 52530.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 RAM 3500 ",
-      "vin": "3C63RRPL0PG509218",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/81d52f74e102.html",
-      "year": 2023,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 73121.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 GMC Sierra 1500 ",
-      "vin": "3GTUUDEL6RG262033",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/8eed83ebd4ba.html",
-      "year": 2024,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 49337.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 GMC Terrain ",
-      "vin": "3GKALTEG8RL253235",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/d3d41796e4c0.html",
-      "year": 2024,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 27824.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Hyundai Elantra Preferredin Prince George",
       "vin": "KMHLM4DG5RU712702",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/9e78bec3a00e.html",
@@ -1282,25 +1358,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Jeep Compass ",
-      "vin": "3C4NJDAN9RT592308",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/2308ef132e57.html",
+      "name": "2024 Nissan Sentra Sin Prince George",
+      "vin": "3N1AB8BV9RY310644",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/99202bf8933e.html",
       "year": 2024,
-      "make": "Jeep",
-      "model": "Compass",
+      "make": "Nissan",
+      "model": "Sentra",
       "condition": "used",
-      "price": 29467.0,
+      "price": 22593.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Jeep Gladiator ",
-      "vin": "1C6HJTAG6RL120577",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/231233baf5dd.html",
+      "name": "2024 Nissan Sentra S Plusin Prince George",
+      "vin": "3N1AB8BV5RY327781",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/9b5bc4b5fb8d.html",
       "year": 2024,
-      "make": "Jeep",
-      "model": "Gladiator",
+      "make": "Nissan",
+      "model": "Sentra",
       "condition": "used",
-      "price": 44639.0,
+      "price": 21182.0,
       "price_currency": "CAD"
     },
     {
@@ -1400,28 +1476,6 @@
       "model": "Elantra",
       "condition": "used",
       "price": 23372.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Rogue Sin Prince George",
-      "vin": "JN8BT3ABXSW412805",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/61b3bfea94e9.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 26956.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Rogue Sin Prince George",
-      "vin": "JN8BT3AB5SW171199",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/286a3beadc32.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 27127.0,
       "price_currency": "CAD"
     },
     {
@@ -1774,17 +1828,6 @@
       "model": "Wrangler",
       "condition": "new",
       "price": 44777.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Seltos LXin Prince George",
-      "vin": "KNDEPCAA1T7827785",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/used/425cf13b1cf2.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "used",
-      "price": 26820.0,
       "price_currency": "CAD"
     },
     {
