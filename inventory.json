@@ -1,6 +1,6 @@
 {
   "dealership": "Northland Chrysler Jeep Dodge",
-  "generated_at": "2026-11-18T22:42:08",
+  "generated_at": "2026-12-10T18:11:33",
   "vehicle_count": 194,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -647,10 +647,10 @@
     },
     {
       "name": "Jeep Cherokee 2026 for salein Prince George",
-      "vin": "3C4PJMB28TT229549",
+      "vin": "3C4PJMB2XTT276985",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/f5dbe4d8cee0.html",
       "condition": "new",
-      "price": 44777.0,
+      "price": 45882.0,
       "price_currency": "CAD"
     },
     {
@@ -683,14 +683,6 @@
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/342ad62e3711.html",
       "condition": "new",
       "price": 62923.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Jeep Grand Wagoneer L 2026 for salein Prince George",
-      "vin": "1C4SJSBP0TS196400",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/9549c93f1b65.html",
-      "condition": "new",
-      "price": 94777.0,
       "price_currency": "CAD"
     },
     {
@@ -758,6 +750,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Compass 2027 for salein Prince George",
+      "vin": "3C4NJDBN5VT565342",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/295af78924d4.html",
+      "condition": "new",
+      "price": 47383.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Grand Cherokee 2027 for salein Prince George",
       "vin": "1C4RJHAG9VC595127",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/f828064d6614.html",
@@ -794,7 +794,7 @@
       "vin": "3C63R3DLXVG421209",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/72fec0eea3c6.html",
       "condition": "new",
-      "price": 99243.0,
+      "price": 90743.0,
       "price_currency": "CAD"
     },
     {
@@ -1425,14 +1425,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Jeep Cherokee Limited | 4WD | Leather | Sunroof | NAV | Apple CarPlay | Remote Start | Heated Seats | Bluetoothin Prince George",
-      "vin": "3C4PJMB24TT228351",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/c2558ebbd085.html",
+      "name": "New 2026 Jeep Cherokee Limited | 4WD | Leather | Remote Start | NAV | Sunroof | Backup Camera | Apple CarPlayin Prince George",
+      "vin": "3C4PJMB26TT228352",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/5af0c4d0b51d.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Cherokee",
       "condition": "new",
-      "price": 54577.0,
+      "price": 51777.0,
       "price_currency": "CAD"
     },
     {
@@ -1444,17 +1444,6 @@
       "model": "Cherokee",
       "condition": "new",
       "price": 46873.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Jeep Cherokee Laredo | 4WD | Apple CarPlay | Remote Start | Heated Seats | Backup Camera | Android Auto |in Prince George",
-      "vin": "3C4PJMB28TT229549",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/437f1e58666c.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 44777.0,
       "price_currency": "CAD"
     },
     {
@@ -1586,7 +1575,7 @@
       "make": "Jeep",
       "model": "Compass",
       "condition": "new",
-      "price": 45468.0,
+      "price": 43777.0,
       "price_currency": "CAD"
     },
     {
@@ -1722,17 +1711,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Jeep Compass Northin Prince George",
-      "vin": "3C4NJDBN3TT152848",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/3bcecda9b907.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "new",
-      "price": 38633.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Jeep Compass 85th Anniversary | 4WD | Sunroof | Apple CarPlay | Remote Start | Heated Seats | Backup Camera |in Prince George",
       "vin": "3C4NJDBN2TT296049",
       "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/bad13a23c625.html",
@@ -1766,25 +1744,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Jeep Gladiator Willys | Cloth | Heated Front Seats | Remote Start | 4WD | Apple CarPlay | Android Autoin Prince George",
-      "vin": "1C6PJTAG7TL153669",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/e8e7871ce7f2.html",
+      "name": "New 2026 Jeep Compass Sportin Prince George",
+      "vin": "3C4NJDANXTT216627",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/0e25696b2776.html",
       "year": 2026,
       "make": "Jeep",
-      "model": "Gladiator",
+      "model": "Compass",
       "condition": "new",
-      "price": 53777.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Jeep Gladiator Sport S | 4WD | V6 | NAV | Apple CarPlay | Heated Seats | Backup Camera | Android Auto |in Prince George",
-      "vin": "1C6RJTAG5TL193659",
-      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/983a9d6d647a.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Gladiator",
-      "condition": "new",
-      "price": 54217.0,
+      "price": 32777.0,
       "price_currency": "CAD"
     },
     {
@@ -1828,7 +1795,40 @@
       "make": "Chrysler",
       "model": "Grand Caravan",
       "condition": "new",
-      "price": 52087.0,
+      "price": 51087.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Jeep Compass Northin Prince George",
+      "vin": "3C4NJDBN9VT565344",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/768fc5f4ac52.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "new",
+      "price": 47928.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Jeep Compass Northin Prince George",
+      "vin": "3C4NJDBN7VT565343",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/63d2e473b67d.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "new",
+      "price": 48028.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Jeep Compass Northin Prince George",
+      "vin": "3C4NJDBN5VT565342",
+      "url": "https://willyml1979-dotcom.github.io/northland-chrysler-jeep-dodge-mirror/new/b89eaad43d31.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "new",
+      "price": 47383.0,
       "price_currency": "CAD"
     }
   ]
